@@ -1,0 +1,10 @@
+{
+  "name": "flame-btc",
+  "icon": "https://flame-btc.com/icon-192.png",
+  "slug": "flame-btc",
+  "description": "Generative fractal flames inscribed on Bitcoin. Each flame's shape comes from its own inscription ID, and the block it lands in sets its colours and rarity.",
+  "supply": "6",
+  "twitter_link": "https://x.com/flamebtc_art",
+  "discord_link": "",
+  "website_link": "https://flame-btc.com"
+}

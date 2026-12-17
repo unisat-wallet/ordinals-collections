@@ -1,0 +1,2002 @@
+[
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i0",
+    "meta": {
+      "name": "BTC-1234",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "ash"
+        },
+        {
+          "trait_type": "ring",
+          "value": "peach"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "diamond"
+        },
+        {
+          "trait_type": "aura",
+          "value": "none"
+        },
+        {
+          "trait_type": "trace",
+          "value": "rough"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "common"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "14559"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "1234"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i1",
+    "meta": {
+      "name": "BTC-2048",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "cosmic"
+        },
+        {
+          "trait_type": "ring",
+          "value": "coral"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "cross"
+        },
+        {
+          "trait_type": "aura",
+          "value": "none"
+        },
+        {
+          "trait_type": "trace",
+          "value": "hatched"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "rare"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "1453"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "2048"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i2",
+    "meta": {
+      "name": "BTC-2066",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "ash"
+        },
+        {
+          "trait_type": "ring",
+          "value": "amber"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "ring"
+        },
+        {
+          "trait_type": "aura",
+          "value": "phoenix-aura"
+        },
+        {
+          "trait_type": "trace",
+          "value": "dotted"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "legendary"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "214"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "2066"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i3",
+    "meta": {
+      "name": "BTC-4096",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "cocoa"
+        },
+        {
+          "trait_type": "ring",
+          "value": "terracotta"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "diamond"
+        },
+        {
+          "trait_type": "aura",
+          "value": "none"
+        },
+        {
+          "trait_type": "trace",
+          "value": "smooth"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "common"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "17126"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "4096"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i4",
+    "meta": {
+      "name": "BTC-5000",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "warm-void"
+        },
+        {
+          "trait_type": "ring",
+          "value": "peach"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "diamond"
+        },
+        {
+          "trait_type": "aura",
+          "value": "none"
+        },
+        {
+          "trait_type": "trace",
+          "value": "dotted"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "common"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "19388"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "5000"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i5",
+    "meta": {
+      "name": "BTC-6887",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "ivory-mist"
+        },
+        {
+          "trait_type": "ring",
+          "value": "peach"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "diamond"
+        },
+        {
+          "trait_type": "aura",
+          "value": "none"
+        },
+        {
+          "trait_type": "trace",
+          "value": "fractured"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "legendary"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "212"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "6887"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i6",
+    "meta": {
+      "name": "BTC-6893",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "ember-shade"
+        },
+        {
+          "trait_type": "ring",
+          "value": "phoenix"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "ring"
+        },
+        {
+          "trait_type": "aura",
+          "value": "sparks"
+        },
+        {
+          "trait_type": "trace",
+          "value": "smooth"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "legendary"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "213"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "6893"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i7",
+    "meta": {
+      "name": "BTC-6988",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "ash"
+        },
+        {
+          "trait_type": "ring",
+          "value": "peach"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "void"
+        },
+        {
+          "trait_type": "aura",
+          "value": "phoenix-aura"
+        },
+        {
+          "trait_type": "trace",
+          "value": "etched"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "mythic"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "6"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "6988"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i8",
+    "meta": {
+      "name": "BTC-7077",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "ash"
+        },
+        {
+          "trait_type": "ring",
+          "value": "amber"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "slit"
+        },
+        {
+          "trait_type": "aura",
+          "value": "sparks"
+        },
+        {
+          "trait_type": "trace",
+          "value": "double"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "uncommon"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "8288"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "7077"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i9",
+    "meta": {
+      "name": "BTC-7777",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "cocoa"
+        },
+        {
+          "trait_type": "ring",
+          "value": "terracotta"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "square"
+        },
+        {
+          "trait_type": "aura",
+          "value": "halo"
+        },
+        {
+          "trait_type": "trace",
+          "value": "smooth"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "common"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "14819"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "7777"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i10",
+    "meta": {
+      "name": "BTC-9000",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "warm-void"
+        },
+        {
+          "trait_type": "ring",
+          "value": "sandstone"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "diamond"
+        },
+        {
+          "trait_type": "aura",
+          "value": "halo"
+        },
+        {
+          "trait_type": "trace",
+          "value": "smooth"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "uncommon"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "6369"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "9000"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i11",
+    "meta": {
+      "name": "BTC-9224",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "cocoa"
+        },
+        {
+          "trait_type": "ring",
+          "value": "sandstone"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "square"
+        },
+        {
+          "trait_type": "aura",
+          "value": "phoenix-aura"
+        },
+        {
+          "trait_type": "trace",
+          "value": "fractured"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "mythic"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "4"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "9224"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i12",
+    "meta": {
+      "name": "BTC-10119",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "ivory-mist"
+        },
+        {
+          "trait_type": "ring",
+          "value": "peach"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "void"
+        },
+        {
+          "trait_type": "aura",
+          "value": "phoenix-aura"
+        },
+        {
+          "trait_type": "trace",
+          "value": "rough"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "mythic"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "3"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "10119"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i13",
+    "meta": {
+      "name": "BTC-11111",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "warm-void"
+        },
+        {
+          "trait_type": "ring",
+          "value": "coral"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "cross"
+        },
+        {
+          "trait_type": "aura",
+          "value": "particles"
+        },
+        {
+          "trait_type": "trace",
+          "value": "double"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "uncommon"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "7250"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "11111"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i14",
+    "meta": {
+      "name": "BTC-12621",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "ivory-mist"
+        },
+        {
+          "trait_type": "ring",
+          "value": "peach"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "diamond"
+        },
+        {
+          "trait_type": "aura",
+          "value": "phoenix-aura"
+        },
+        {
+          "trait_type": "trace",
+          "value": "fractured"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "mythic"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "5"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "12621"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i15",
+    "meta": {
+      "name": "BTC-13133",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "ash"
+        },
+        {
+          "trait_type": "ring",
+          "value": "rust"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "cross"
+        },
+        {
+          "trait_type": "aura",
+          "value": "phoenix-aura"
+        },
+        {
+          "trait_type": "trace",
+          "value": "double"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "legendary"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "216"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "13133"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i16",
+    "meta": {
+      "name": "BTC-13135",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "ember-shade"
+        },
+        {
+          "trait_type": "ring",
+          "value": "peach"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "ring"
+        },
+        {
+          "trait_type": "aura",
+          "value": "none"
+        },
+        {
+          "trait_type": "trace",
+          "value": "smooth"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "common"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "10473"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "13135"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i17",
+    "meta": {
+      "name": "BTC-15107",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "smoke"
+        },
+        {
+          "trait_type": "ring",
+          "value": "terracotta"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "ring"
+        },
+        {
+          "trait_type": "aura",
+          "value": "soft-glow"
+        },
+        {
+          "trait_type": "trace",
+          "value": "fractured"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "legendary"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "215"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "15107"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i18",
+    "meta": {
+      "name": "BTC-16384",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "ash"
+        },
+        {
+          "trait_type": "ring",
+          "value": "coral"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "slit"
+        },
+        {
+          "trait_type": "aura",
+          "value": "none"
+        },
+        {
+          "trait_type": "trace",
+          "value": "gradient"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "common"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "11103"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "16384"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i19",
+    "meta": {
+      "name": "BTC-18929",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "rust-haze"
+        },
+        {
+          "trait_type": "ring",
+          "value": "phoenix"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "diamond"
+        },
+        {
+          "trait_type": "aura",
+          "value": "burst"
+        },
+        {
+          "trait_type": "trace",
+          "value": "fractured"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "mythic"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "2"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "18929"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i20",
+    "meta": {
+      "name": "BTC-19858",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "cosmic"
+        },
+        {
+          "trait_type": "ring",
+          "value": "coral"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "void"
+        },
+        {
+          "trait_type": "aura",
+          "value": "phoenix-aura"
+        },
+        {
+          "trait_type": "trace",
+          "value": "smooth"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "mythic"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "1"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "19858"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i21",
+    "meta": {
+      "name": "BTC-20991",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "warm-void"
+        },
+        {
+          "trait_type": "ring",
+          "value": "coral"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "square"
+        },
+        {
+          "trait_type": "aura",
+          "value": "none"
+        },
+        {
+          "trait_type": "trace",
+          "value": "dotted"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "common"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "20437"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "20991"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i22",
+    "meta": {
+      "name": "BTC-20992",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "ember-shade"
+        },
+        {
+          "trait_type": "ring",
+          "value": "terracotta"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "dot"
+        },
+        {
+          "trait_type": "aura",
+          "value": "soft-glow"
+        },
+        {
+          "trait_type": "trace",
+          "value": "double"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "common"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "16505"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "20992"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i23",
+    "meta": {
+      "name": "BTC-20993",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "rust-haze"
+        },
+        {
+          "trait_type": "ring",
+          "value": "terracotta"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "diamond"
+        },
+        {
+          "trait_type": "aura",
+          "value": "none"
+        },
+        {
+          "trait_type": "trace",
+          "value": "double"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "common"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "12673"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "20993"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i24",
+    "meta": {
+      "name": "BTC-20994",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "cocoa"
+        },
+        {
+          "trait_type": "ring",
+          "value": "amber"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "dot"
+        },
+        {
+          "trait_type": "aura",
+          "value": "none"
+        },
+        {
+          "trait_type": "trace",
+          "value": "rough"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "common"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "11976"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "20994"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i25",
+    "meta": {
+      "name": "BTC-20995",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "ivory-mist"
+        },
+        {
+          "trait_type": "ring",
+          "value": "peach"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "cross"
+        },
+        {
+          "trait_type": "aura",
+          "value": "none"
+        },
+        {
+          "trait_type": "trace",
+          "value": "double"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "uncommon"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "4473"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "20995"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i26",
+    "meta": {
+      "name": "BTC-20996",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "plum-shade"
+        },
+        {
+          "trait_type": "ring",
+          "value": "terracotta"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "slit"
+        },
+        {
+          "trait_type": "aura",
+          "value": "particles"
+        },
+        {
+          "trait_type": "trace",
+          "value": "hatched"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "uncommon"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "4057"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "20996"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i27",
+    "meta": {
+      "name": "BTC-20997",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "warm-void"
+        },
+        {
+          "trait_type": "ring",
+          "value": "coral"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "triangle"
+        },
+        {
+          "trait_type": "aura",
+          "value": "soft-glow"
+        },
+        {
+          "trait_type": "trace",
+          "value": "fractured"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "legendary"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "641"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "20997"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i28",
+    "meta": {
+      "name": "BTC-20998",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "ember-shade"
+        },
+        {
+          "trait_type": "ring",
+          "value": "terracotta"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "ring"
+        },
+        {
+          "trait_type": "aura",
+          "value": "particles"
+        },
+        {
+          "trait_type": "trace",
+          "value": "dotted"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "uncommon"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "4892"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "20998"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i29",
+    "meta": {
+      "name": "BTC-20999",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "plum-shade"
+        },
+        {
+          "trait_type": "ring",
+          "value": "coral"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "slit"
+        },
+        {
+          "trait_type": "aura",
+          "value": "none"
+        },
+        {
+          "trait_type": "trace",
+          "value": "double"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "common"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "8926"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "20999"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i30",
+    "meta": {
+      "name": "BTC-21000",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "ember-shade"
+        },
+        {
+          "trait_type": "ring",
+          "value": "terracotta"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "dot"
+        },
+        {
+          "trait_type": "aura",
+          "value": "particles"
+        },
+        {
+          "trait_type": "trace",
+          "value": "smooth"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "common"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "13015"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "21000"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i31",
+    "meta": {
+      "name": "BTC-0001",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "ash"
+        },
+        {
+          "trait_type": "ring",
+          "value": "coral"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "diamond"
+        },
+        {
+          "trait_type": "aura",
+          "value": "none"
+        },
+        {
+          "trait_type": "trace",
+          "value": "dotted"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "common"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "19447"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i32",
+    "meta": {
+      "name": "BTC-0002",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "warm-void"
+        },
+        {
+          "trait_type": "ring",
+          "value": "terracotta"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "dot"
+        },
+        {
+          "trait_type": "aura",
+          "value": "particles"
+        },
+        {
+          "trait_type": "trace",
+          "value": "fractured"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "legendary"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "443"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i33",
+    "meta": {
+      "name": "BTC-0003",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "rust-haze"
+        },
+        {
+          "trait_type": "ring",
+          "value": "terracotta"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "triangle"
+        },
+        {
+          "trait_type": "aura",
+          "value": "particles"
+        },
+        {
+          "trait_type": "trace",
+          "value": "double"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "uncommon"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "6317"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "3"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i34",
+    "meta": {
+      "name": "BTC-0004",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "warm-void"
+        },
+        {
+          "trait_type": "ring",
+          "value": "coral"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "ring"
+        },
+        {
+          "trait_type": "aura",
+          "value": "mist"
+        },
+        {
+          "trait_type": "trace",
+          "value": "gradient"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "rare"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "3029"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "4"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i35",
+    "meta": {
+      "name": "BTC-0005",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "smoke"
+        },
+        {
+          "trait_type": "ring",
+          "value": "coral"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "diamond"
+        },
+        {
+          "trait_type": "aura",
+          "value": "none"
+        },
+        {
+          "trait_type": "trace",
+          "value": "etched"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "uncommon"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "6506"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "5"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i36",
+    "meta": {
+      "name": "BTC-0006",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "rust-haze"
+        },
+        {
+          "trait_type": "ring",
+          "value": "coral"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "slit"
+        },
+        {
+          "trait_type": "aura",
+          "value": "soft-glow"
+        },
+        {
+          "trait_type": "trace",
+          "value": "smooth"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "common"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "12786"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "6"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i37",
+    "meta": {
+      "name": "BTC-0007",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "warm-void"
+        },
+        {
+          "trait_type": "ring",
+          "value": "terracotta"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "slit"
+        },
+        {
+          "trait_type": "aura",
+          "value": "particles"
+        },
+        {
+          "trait_type": "trace",
+          "value": "hatched"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "uncommon"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "7333"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "7"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i38",
+    "meta": {
+      "name": "BTC-0008",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "ash"
+        },
+        {
+          "trait_type": "ring",
+          "value": "terracotta"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "triangle"
+        },
+        {
+          "trait_type": "aura",
+          "value": "halo"
+        },
+        {
+          "trait_type": "trace",
+          "value": "hatched"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "common"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "11182"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "8"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i39",
+    "meta": {
+      "name": "BTC-0009",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "cosmic"
+        },
+        {
+          "trait_type": "ring",
+          "value": "terracotta"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "dot"
+        },
+        {
+          "trait_type": "aura",
+          "value": "none"
+        },
+        {
+          "trait_type": "trace",
+          "value": "dotted"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "rare"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "2617"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "9"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i40",
+    "meta": {
+      "name": "BTC-0010",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "warm-void"
+        },
+        {
+          "trait_type": "ring",
+          "value": "amber"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "diamond"
+        },
+        {
+          "trait_type": "aura",
+          "value": "sparks"
+        },
+        {
+          "trait_type": "trace",
+          "value": "dotted"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "common"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "11535"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "10"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i41",
+    "meta": {
+      "name": "BTC-0100",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "warm-void"
+        },
+        {
+          "trait_type": "ring",
+          "value": "rust"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "diamond"
+        },
+        {
+          "trait_type": "aura",
+          "value": "none"
+        },
+        {
+          "trait_type": "trace",
+          "value": "dotted"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "common"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "14439"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "100"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i42",
+    "meta": {
+      "name": "BTC-0256",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "warm-void"
+        },
+        {
+          "trait_type": "ring",
+          "value": "amber"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "triangle"
+        },
+        {
+          "trait_type": "aura",
+          "value": "mist"
+        },
+        {
+          "trait_type": "trace",
+          "value": "gradient"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "uncommon"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "4059"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "256"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i43",
+    "meta": {
+      "name": "BTC-0500",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "warm-void"
+        },
+        {
+          "trait_type": "ring",
+          "value": "amber"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "dot"
+        },
+        {
+          "trait_type": "aura",
+          "value": "constellation"
+        },
+        {
+          "trait_type": "trace",
+          "value": "rough"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "rare"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "1586"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "500"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i44",
+    "meta": {
+      "name": "BTC-0666",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "ember-shade"
+        },
+        {
+          "trait_type": "ring",
+          "value": "rust"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "triangle"
+        },
+        {
+          "trait_type": "aura",
+          "value": "halo"
+        },
+        {
+          "trait_type": "trace",
+          "value": "etched"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "uncommon"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "3464"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "666"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i45",
+    "meta": {
+      "name": "BTC-0777",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "warm-void"
+        },
+        {
+          "trait_type": "ring",
+          "value": "coral"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "slit"
+        },
+        {
+          "trait_type": "aura",
+          "value": "mist"
+        },
+        {
+          "trait_type": "trace",
+          "value": "hatched"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "uncommon"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "6118"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "777"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i46",
+    "meta": {
+      "name": "BTC-0809",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "plum-shade"
+        },
+        {
+          "trait_type": "ring",
+          "value": "amber"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "void"
+        },
+        {
+          "trait_type": "aura",
+          "value": "none"
+        },
+        {
+          "trait_type": "trace",
+          "value": "rough"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "legendary"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "217"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "809"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i47",
+    "meta": {
+      "name": "BTC-0888",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "warm-void"
+        },
+        {
+          "trait_type": "ring",
+          "value": "coral"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "dot"
+        },
+        {
+          "trait_type": "aura",
+          "value": "halo"
+        },
+        {
+          "trait_type": "trace",
+          "value": "smooth"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "common"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "20286"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "888"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i48",
+    "meta": {
+      "name": "BTC-0999",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "ember-shade"
+        },
+        {
+          "trait_type": "ring",
+          "value": "amber"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "square"
+        },
+        {
+          "trait_type": "aura",
+          "value": "halo"
+        },
+        {
+          "trait_type": "trace",
+          "value": "shimmer"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "rare"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "1563"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "999"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i49",
+    "meta": {
+      "name": "BTC-1024",
+      "attributes": [
+        {
+          "trait_type": "field",
+          "value": "rust-haze"
+        },
+        {
+          "trait_type": "ring",
+          "value": "peach"
+        },
+        {
+          "trait_type": "pupil",
+          "value": "dot"
+        },
+        {
+          "trait_type": "aura",
+          "value": "soft-glow"
+        },
+        {
+          "trait_type": "trace",
+          "value": "hatched"
+        },
+        {
+          "trait_type": "rarity_tier",
+          "value": "common"
+        },
+        {
+          "trait_type": "rarity_rank",
+          "value": "12540"
+        },
+        {
+          "trait_type": "token_id",
+          "value": "1024"
+        }
+      ]
+    }
+  }
+]

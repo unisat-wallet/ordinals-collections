@@ -1,0 +1,290 @@
+[
+  {
+    "id": "a09e971ab527ac34b9280fc1bbd088e1bde37d2f3bd30bc87c60ddded456d521i0",
+    "meta": {
+      "name": "flame-btc #1",
+      "attributes": [
+        {
+          "trait_type": "Tier",
+          "value": "Uncommon"
+        },
+        {
+          "trait_type": "Palette",
+          "value": "Block"
+        },
+        {
+          "trait_type": "Symmetry",
+          "value": "4-fold"
+        },
+        {
+          "trait_type": "Tempo",
+          "value": "Largo"
+        },
+        {
+          "trait_type": "Position",
+          "value": "Mid-block"
+        },
+        {
+          "trait_type": "Luck",
+          "value": "None"
+        },
+        {
+          "trait_type": "Bullseye",
+          "value": "No"
+        },
+        {
+          "trait_type": "Sat",
+          "value": "Common"
+        },
+        {
+          "trait_type": "Height",
+          "value": "Plain"
+        },
+        {
+          "trait_type": "Epoch",
+          "value": "5"
+        }
+      ]
+    }
+  },
+  {
+    "id": "5661152131f62c9740f6cd7f4ead37617320efca792d3c7c8af22fcd3d76b10ai0",
+    "meta": {
+      "name": "flame-btc #2",
+      "attributes": [
+        {
+          "trait_type": "Tier",
+          "value": "Common"
+        },
+        {
+          "trait_type": "Palette",
+          "value": "Block"
+        },
+        {
+          "trait_type": "Symmetry",
+          "value": "4-fold"
+        },
+        {
+          "trait_type": "Tempo",
+          "value": "Largo"
+        },
+        {
+          "trait_type": "Position",
+          "value": "Mid-block"
+        },
+        {
+          "trait_type": "Luck",
+          "value": "None"
+        },
+        {
+          "trait_type": "Bullseye",
+          "value": "No"
+        },
+        {
+          "trait_type": "Sat",
+          "value": "Common"
+        },
+        {
+          "trait_type": "Height",
+          "value": "Plain"
+        },
+        {
+          "trait_type": "Epoch",
+          "value": "5"
+        }
+      ]
+    }
+  },
+  {
+    "id": "5485c514e38e2f5d5cfda7cc527a988931e1f48808369c4c33f32efa1c659324i0",
+    "meta": {
+      "name": "flame-btc #3",
+      "attributes": [
+        {
+          "trait_type": "Tier",
+          "value": "Rare"
+        },
+        {
+          "trait_type": "Palette",
+          "value": "Block"
+        },
+        {
+          "trait_type": "Symmetry",
+          "value": "Mirror"
+        },
+        {
+          "trait_type": "Tempo",
+          "value": "Largo"
+        },
+        {
+          "trait_type": "Position",
+          "value": "Early"
+        },
+        {
+          "trait_type": "Luck",
+          "value": "None"
+        },
+        {
+          "trait_type": "Bullseye",
+          "value": "No"
+        },
+        {
+          "trait_type": "Sat",
+          "value": "Common"
+        },
+        {
+          "trait_type": "Height",
+          "value": "Plain"
+        },
+        {
+          "trait_type": "Epoch",
+          "value": "5"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fcfe312a5e25ebf39a7a9585fa01d3dccafa6646744105aff21d528043b175f4i0",
+    "meta": {
+      "name": "flame-btc #4",
+      "attributes": [
+        {
+          "trait_type": "Tier",
+          "value": "Common"
+        },
+        {
+          "trait_type": "Palette",
+          "value": "Block"
+        },
+        {
+          "trait_type": "Symmetry",
+          "value": "Asymmetric"
+        },
+        {
+          "trait_type": "Tempo",
+          "value": "Largo"
+        },
+        {
+          "trait_type": "Position",
+          "value": "Early"
+        },
+        {
+          "trait_type": "Luck",
+          "value": "None"
+        },
+        {
+          "trait_type": "Bullseye",
+          "value": "No"
+        },
+        {
+          "trait_type": "Sat",
+          "value": "Common"
+        },
+        {
+          "trait_type": "Height",
+          "value": "Plain"
+        },
+        {
+          "trait_type": "Epoch",
+          "value": "5"
+        }
+      ]
+    }
+  },
+  {
+    "id": "742d5621c6a48175d374fcfec225e7d60b0aeef5881610ca665e1d3557181ec0i0",
+    "meta": {
+      "name": "flame-btc #5",
+      "attributes": [
+        {
+          "trait_type": "Tier",
+          "value": "Epic"
+        },
+        {
+          "trait_type": "Palette",
+          "value": "Block"
+        },
+        {
+          "trait_type": "Symmetry",
+          "value": "Asymmetric"
+        },
+        {
+          "trait_type": "Tempo",
+          "value": "Largo"
+        },
+        {
+          "trait_type": "Position",
+          "value": "Mid-block"
+        },
+        {
+          "trait_type": "Luck",
+          "value": "None"
+        },
+        {
+          "trait_type": "Bullseye",
+          "value": "No"
+        },
+        {
+          "trait_type": "Sat",
+          "value": "Common"
+        },
+        {
+          "trait_type": "Height",
+          "value": "Plain"
+        },
+        {
+          "trait_type": "Epoch",
+          "value": "5"
+        }
+      ]
+    }
+  },
+  {
+    "id": "546b695b141d52a77fe6db37cb88a6b76a60bb88337958c81bf4066fddacf301i0",
+    "meta": {
+      "name": "flame-btc #6",
+      "attributes": [
+        {
+          "trait_type": "Tier",
+          "value": "Legendary"
+        },
+        {
+          "trait_type": "Palette",
+          "value": "Block"
+        },
+        {
+          "trait_type": "Symmetry",
+          "value": "Mirrored 2-fold"
+        },
+        {
+          "trait_type": "Tempo",
+          "value": "Andante"
+        },
+        {
+          "trait_type": "Position",
+          "value": "Mid-block"
+        },
+        {
+          "trait_type": "Luck",
+          "value": "None"
+        },
+        {
+          "trait_type": "Bullseye",
+          "value": "Yes"
+        },
+        {
+          "trait_type": "Sat",
+          "value": "Common"
+        },
+        {
+          "trait_type": "Height",
+          "value": "Plain"
+        },
+        {
+          "trait_type": "Epoch",
+          "value": "5"
+        }
+      ]
+    }
+  }
+]

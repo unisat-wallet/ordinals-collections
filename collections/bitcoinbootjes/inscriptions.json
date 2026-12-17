@@ -1,0 +1,226 @@
+[
+  {
+    "id": "8999d86d7762db13bdc3d7833f3a4b1f8f900d28cfa263aba5c3e81a9d09d0adi0",
+    "meta": {
+      "name": "Bootje #002",
+      "attributes": [
+        {
+          "trait_type": "Boat Type",
+          "value": "Gently Folded"
+        },
+        {
+          "trait_type": "Theme",
+          "value": "F0ck H0kjes"
+        },
+        {
+          "trait_type": "Background Color",
+          "value": "Blue/Orange"
+        },
+        {
+          "trait_type": "Message",
+          "value": "You are not your label."
+        },
+        {
+          "trait_type": "Format",
+          "value": "369x369 px"
+        }
+      ]
+    }
+  },
+  {
+    "id": "10be217c8cccc00249fd0151c478f21c4514a7ff719fbaa349cdda73ede41605i0",
+    "meta": {
+      "name": "Bootje #004",
+      "attributes": [
+        {
+          "trait_type": "Boat Type",
+          "value": "Unbitten"
+        },
+        {
+          "trait_type": "Theme",
+          "value": "F0ck H0kjes"
+        },
+        {
+          "trait_type": "Background Color",
+          "value": "Pink/green"
+        },
+        {
+          "trait_type": "Message",
+          "value": "Silence breaks boxes."
+        },
+        {
+          "trait_type": "Format",
+          "value": "369x369 px"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fb6388a9b14c9d7d1da479183d9ac956f1a1387d986ba1be63f2c42cf0c31dfdi0",
+    "meta": {
+      "name": "Bootje #003",
+      "attributes": [
+        {
+          "trait_type": "Boat Type",
+          "value": "Full Meeuw attack"
+        },
+        {
+          "trait_type": "Theme",
+          "value": "F0ck H0kjes"
+        },
+        {
+          "trait_type": "Background Color",
+          "value": "Red/Blue"
+        },
+        {
+          "trait_type": "Message",
+          "value": "Let color lead the way."
+        },
+        {
+          "trait_type": "Format",
+          "value": "369x369 px"
+        }
+      ]
+    }
+  },
+  {
+    "id": "c9394ebdf75e9edeeaee116ed5ce64cd924869bd3d5a794ef832958852f092afi0",
+    "meta": {
+      "name": "Bootje #001",
+      "attributes": [
+        {
+          "trait_type": "Boat Type",
+          "value": "Lightly pecked by Meeuw"
+        },
+        {
+          "trait_type": "Theme",
+          "value": "F0ck H0kjes"
+        },
+        {
+          "trait_type": "Background Color",
+          "value": "Green/Pink"
+        },
+        {
+          "trait_type": "Message",
+          "value": "Float freely, no anchors."
+        },
+        {
+          "trait_type": "Format",
+          "value": "369x369 px"
+        }
+      ]
+    }
+  },
+  {
+    "id": "cccdef89b49603eb833602c32a3e063e8351c80cba608fb3c8d9f1c49ba2e7b6i0",
+    "meta": {
+      "name": "Bootje #007",
+      "attributes": [
+        {
+          "trait_type": "Boat Type",
+          "value": "Torn wing edition"
+        },
+        {
+          "trait_type": "Theme",
+          "value": "F0ck H0kjes"
+        },
+        {
+          "trait_type": "Background Color",
+          "value": "Green/red"
+        },
+        {
+          "trait_type": "Message",
+          "value": "Weirdness is a compass."
+        },
+        {
+          "trait_type": "Format",
+          "value": "369x369 px"
+        }
+      ]
+    }
+  },
+  {
+    "id": "12eb3a4f7ac90e1d34bf0059c961d72a27e5688b272936a02487e8fbc8d287f7i0",
+    "meta": {
+      "name": "Bootje #005",
+      "attributes": [
+        {
+          "trait_type": "Boat Type",
+          "value": "Survivor of Meeuw's beak"
+        },
+        {
+          "trait_type": "Theme",
+          "value": "F0ck H0kjes"
+        },
+        {
+          "trait_type": "Background Color",
+          "value": "Blue/red"
+        },
+        {
+          "trait_type": "Message",
+          "value": "Chaos folds into art."
+        },
+        {
+          "trait_type": "Format",
+          "value": "369x369 px"
+        }
+      ]
+    }
+  },
+  {
+    "id": "7c5e2068bed8c63afe25e3faf8d34370f2d4a5e08d3fda9f344513d5c63f61f9i0",
+    "meta": {
+      "name": "Bootje #006",
+      "attributes": [
+        {
+          "trait_type": "Boat Type",
+          "value": "Slightly bent (Meeuw curious)"
+        },
+        {
+          "trait_type": "Theme",
+          "value": "F0ck H0kjes"
+        },
+        {
+          "trait_type": "Background Color",
+          "value": "Red/green"
+        },
+        {
+          "trait_type": "Message",
+          "value": "Balance bends the norm."
+        },
+        {
+          "trait_type": "Format",
+          "value": "369x369 px"
+        }
+      ]
+    }
+  },
+  {
+    "id": "649f364d008d46f50beffd2928d6ebe489834669f1b243f12f4c26f8e3a464e4i0",
+    "meta": {
+      "name": "Bootje #008",
+      "attributes": [
+        {
+          "trait_type": "Boat Type",
+          "value": "Portside Meeuw bite"
+        },
+        {
+          "trait_type": "Theme",
+          "value": "F0ck H0kjes"
+        },
+        {
+          "trait_type": "Background Color",
+          "value": "Yellow/blue"
+        },
+        {
+          "trait_type": "Message",
+          "value": "Every fold is freedom."
+        },
+        {
+          "trait_type": "Format",
+          "value": "369x369 px"
+        }
+      ]
+    }
+  }
+]

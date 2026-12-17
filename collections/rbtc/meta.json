@@ -1,0 +1,10 @@
+{
+  "name": "RBTC",
+  "inscription_icon": "a5490541ab78fd0585365ab978b68d26da1debb8e108d1bed2e0ea57b7d473afi0",
+  "slug": "rbtc",
+  "description": "RBTC — 207 of 2222 pieces. A phased release: inscriptions are minted in batches and added to this collection as each batch is confirmed on Bitcoin. Each piece is a 2048x2048 lossless artwork with an encrypted sealed body.",
+  "supply": "207",
+  "twitter_link": "https://x.com/rbtcone",
+  "discord_link": "",
+  "website_link": "https://rbtc.one"
+}

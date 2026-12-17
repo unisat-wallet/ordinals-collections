@@ -1,0 +1,10 @@
+{
+  "name": "Claude",
+  "inscription_icon": "ac3c25473924a326ef5c0f795425c6b6bac8df9cf9d4d403087d621578abe351i20",
+  "slug": "claude",
+  "description": "21,000 procedurally rendered Bitcoin Ordinals. Each piece is a ~280-byte HTML inscription that imports an on-chain JavaScript library and draws itself on canvas. No PNGs, no servers, just math. Holders earn $CLDR yield, can mutate (burn $CLDR for glow/aura/crown/wings), bond soulmates, and vote on collection-wide proposals.",
+  "supply": "50",
+  "twitter_link": "https://x.com/claudeordinals",
+  "discord_link": "",
+  "website_link": "https://claudeordinals.com"
+}
