@@ -1,0 +1,12 @@
+{
+  "name": "Blockhead Frogs",
+  "slug": "blockhead-frogs",
+  "description": "2,814 frogs that live on Bitcoin. The block a frog hatched in picked its head for good. Its body changes with every new block.",
+  "supply": 2814,
+  "icon": "https://blockheadfrogs.com/icon.png",
+  "inscription_icon": "06c78949db321cc1f3917c448f6f9f6fd50894f351a3dabe994ddabf44cb480ei0",
+  "twitter_link": "https://x.com/Satoshi_Sloth",
+  "discord_link": "",
+  "website_link": "https://blockheadfrogs.com",
+  "is_brc2.0": false
+}
