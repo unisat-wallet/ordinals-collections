@@ -5,6 +5,6 @@
   "description": "Only the seeded ENTROPY inscriptions (of the total 999) are currently added to the Magic Eden collection.\n\nEntropy is a collection of 999 inscriptions which were airdropped unseeded.\n\nRecipients must curate their own inscription by inscribing a child inscription with an alphanumeric seed.",
   "twitter_link": "",
   "website_link": "https://entropy.nullish.org",
-  "image_url": "https://storage.satflow.com/collections/entropy.png",
+  "icon": "https://storage.satflow.com/collections/entropy.png",
   "discord_link": "https://discord.gg/rAQDwwXYbS"
 }
