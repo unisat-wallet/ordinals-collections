@@ -1,0 +1,6598 @@
+[
+  {
+    "id": "5e5cfd4cd51eb1fcd5b2265fdd2ccdc53c6f3f9f115d90d83ba7c8277d4c5a68i0",
+    "meta": {
+      "name": "Vibe Coder #1485",
+      "attributes": [
+        {
+          "trait_type": "Category",
+          "value": "Coder"
+        },
+        {
+          "trait_type": "Head",
+          "value": "Prompt Box"
+        },
+        {
+          "trait_type": "Eyes",
+          "value": "smug"
+        },
+        {
+          "trait_type": "Mouth",
+          "value": "grin"
+        },
+        {
+          "trait_type": "Hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "Hoodie",
+          "value": "One More Prompt"
+        },
+        {
+          "trait_type": "Glowing Eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "Background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "eb86dee2c67e1eeb5d8be86fd5ef1ad09e7cbaed8f4a01811825a309f9e670f3i0",
+    "meta": {
+      "name": "Vibe Coder #931",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Human"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Context King Text Patch"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Popart Comic"
+        }
+      ]
+    }
+  },
+  {
+    "id": "eb86dee2c67e1eeb5d8be86fd5ef1ad09e7cbaed8f4a01811825a309f9e670f3i1",
+    "meta": {
+      "name": "Vibe Coder #923",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Human"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Loop Til Done Text Patch"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Deranged Crayon"
+        }
+      ]
+    }
+  },
+  {
+    "id": "eb86dee2c67e1eeb5d8be86fd5ef1ad09e7cbaed8f4a01811825a309f9e670f3i2",
+    "meta": {
+      "name": "Vibe Coder #1415",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Elemental"
+        },
+        {
+          "trait_type": "head",
+          "value": "Ice Elemental"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "smug"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "grin"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Solid Forest Green"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "eb86dee2c67e1eeb5d8be86fd5ef1ad09e7cbaed8f4a01811825a309f9e670f3i3",
+    "meta": {
+      "name": "Vibe Coder #1412",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Dark Sunglasses"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "covered"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "grin"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "GSD Terminal Chest"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "eb86dee2c67e1eeb5d8be86fd5ef1ad09e7cbaed8f4a01811825a309f9e670f3i4",
+    "meta": {
+      "name": "Vibe Coder #2792",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Cosmic"
+        },
+        {
+          "trait_type": "head",
+          "value": "Moon Crater"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "smug"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "grin"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Wen Moon"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "eb86dee2c67e1eeb5d8be86fd5ef1ad09e7cbaed8f4a01811825a309f9e670f3i5",
+    "meta": {
+      "name": "Vibe Coder #2965",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Beast"
+        },
+        {
+          "trait_type": "head",
+          "value": "Lion Gold Mane"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "smug"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "smile"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Solid Olive"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "eb86dee2c67e1eeb5d8be86fd5ef1ad09e7cbaed8f4a01811825a309f9e670f3i6",
+    "meta": {
+      "name": "Vibe Coder #2837",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Bitcoin"
+        },
+        {
+          "trait_type": "head",
+          "value": "Genesis Chancellor"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Meeting That Could Be Email"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "eb86dee2c67e1eeb5d8be86fd5ef1ad09e7cbaed8f4a01811825a309f9e670f3i7",
+    "meta": {
+      "name": "Vibe Coder #2808",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Demon"
+        },
+        {
+          "trait_type": "head",
+          "value": "Glitch Skull"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "teeth"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Vibe Coder Text Patch"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "eb86dee2c67e1eeb5d8be86fd5ef1ad09e7cbaed8f4a01811825a309f9e670f3i8",
+    "meta": {
+      "name": "Vibe Coder #2736",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Food"
+        },
+        {
+          "trait_type": "head",
+          "value": "Nano Banana"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "angry"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Pixel Corrupt"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "eb86dee2c67e1eeb5d8be86fd5ef1ad09e7cbaed8f4a01811825a309f9e670f3i9",
+    "meta": {
+      "name": "Vibe Coder #2700",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Coder"
+        },
+        {
+          "trait_type": "head",
+          "value": "Hologram Head"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "stoned"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "smile"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Touch Grass"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "eb86dee2c67e1eeb5d8be86fd5ef1ad09e7cbaed8f4a01811825a309f9e670f3i10",
+    "meta": {
+      "name": "Vibe Coder #2801",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Mummy Aviator"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "smug"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "smile"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Solid Cream"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "eb86dee2c67e1eeb5d8be86fd5ef1ad09e7cbaed8f4a01811825a309f9e670f3i11",
+    "meta": {
+      "name": "Vibe Coder #2689",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Robot"
+        },
+        {
+          "trait_type": "head",
+          "value": "Autonomous Bot"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "display"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "angry"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Polymarket Degen"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "eb86dee2c67e1eeb5d8be86fd5ef1ad09e7cbaed8f4a01811825a309f9e670f3i12",
+    "meta": {
+      "name": "Vibe Coder #2839",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Elemental"
+        },
+        {
+          "trait_type": "head",
+          "value": "Iceberg Head"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Revolucion Cripto"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "eb86dee2c67e1eeb5d8be86fd5ef1ad09e7cbaed8f4a01811825a309f9e670f3i13",
+    "meta": {
+      "name": "Vibe Coder #2251",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Bitcoin"
+        },
+        {
+          "trait_type": "head",
+          "value": "Gas Fee"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Debug At 3am"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "eb86dee2c67e1eeb5d8be86fd5ef1ad09e7cbaed8f4a01811825a309f9e670f3i14",
+    "meta": {
+      "name": "Vibe Coder #2735",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Elemental"
+        },
+        {
+          "trait_type": "head",
+          "value": "Obsidian"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "teeth"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Open Claw Chest"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "eb86dee2c67e1eeb5d8be86fd5ef1ad09e7cbaed8f4a01811825a309f9e670f3i15",
+    "meta": {
+      "name": "Vibe Coder #1480",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Cosmic"
+        },
+        {
+          "trait_type": "head",
+          "value": "Cosmic Dust Sparkle"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "WAGMI NGMI"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "eb86dee2c67e1eeb5d8be86fd5ef1ad09e7cbaed8f4a01811825a309f9e670f3i16",
+    "meta": {
+      "name": "Vibe Coder #2123",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Coder"
+        },
+        {
+          "trait_type": "head",
+          "value": "Floppy Save"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "smug"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "smile"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Neon Splatter"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "eb86dee2c67e1eeb5d8be86fd5ef1ad09e7cbaed8f4a01811825a309f9e670f3i17",
+    "meta": {
+      "name": "Vibe Coder #1520",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Bitcoin"
+        },
+        {
+          "trait_type": "head",
+          "value": "Gas Fee"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Prune This"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "eb86dee2c67e1eeb5d8be86fd5ef1ad09e7cbaed8f4a01811825a309f9e670f3i18",
+    "meta": {
+      "name": "Vibe Coder #1917",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Minecraft Steve"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "smug"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Solid Cream"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "eb86dee2c67e1eeb5d8be86fd5ef1ad09e7cbaed8f4a01811825a309f9e670f3i19",
+    "meta": {
+      "name": "Vibe Coder #1550",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Demon"
+        },
+        {
+          "trait_type": "head",
+          "value": "Medusa Stone"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "grin"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Solid Black"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "eb86dee2c67e1eeb5d8be86fd5ef1ad09e7cbaed8f4a01811825a309f9e670f3i20",
+    "meta": {
+      "name": "Vibe Coder #1931",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Human"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Solid Charcoal"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "eb86dee2c67e1eeb5d8be86fd5ef1ad09e7cbaed8f4a01811825a309f9e670f3i21",
+    "meta": {
+      "name": "Vibe Coder #2509",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Bitcoin"
+        },
+        {
+          "trait_type": "head",
+          "value": "REKT"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "sad"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "frown"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Context King Text Patch"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "eb86dee2c67e1eeb5d8be86fd5ef1ad09e7cbaed8f4a01811825a309f9e670f3i22",
+    "meta": {
+      "name": "Vibe Coder #2433",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Beast"
+        },
+        {
+          "trait_type": "head",
+          "value": "Koala Chill"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "stoned"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "smile"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Pollock Chaos"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "eb86dee2c67e1eeb5d8be86fd5ef1ad09e7cbaed8f4a01811825a309f9e670f3i23",
+    "meta": {
+      "name": "Vibe Coder #2624",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Demon"
+        },
+        {
+          "trait_type": "head",
+          "value": "Blue Demon"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "angry"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Prune This"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "22ab4102a9281875369edc7ac1c38e1cff6f1b9ac7675469d76a4272d29ea2b0i0",
+    "meta": {
+      "name": "Vibe Coder #1835",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Black Mask"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "covered"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "smile"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Diamond Rain"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "22ab4102a9281875369edc7ac1c38e1cff6f1b9ac7675469d76a4272d29ea2b0i1",
+    "meta": {
+      "name": "Vibe Coder #2328",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Coder"
+        },
+        {
+          "trait_type": "head",
+          "value": "Spaghetti Code"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "grin"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Vibe Coder Origin Story"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "22ab4102a9281875369edc7ac1c38e1cff6f1b9ac7675469d76a4272d29ea2b0i2",
+    "meta": {
+      "name": "Vibe Coder #2082",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Cosmic"
+        },
+        {
+          "trait_type": "head",
+          "value": "Aurora Borealis"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "sad"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "frown"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "REKT Survivor"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "22ab4102a9281875369edc7ac1c38e1cff6f1b9ac7675469d76a4272d29ea2b0i3",
+    "meta": {
+      "name": "Vibe Coder #1916",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Chad Degen"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "covered"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "grin"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Stay Mad Maxi"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "22ab4102a9281875369edc7ac1c38e1cff6f1b9ac7675469d76a4272d29ea2b0i4",
+    "meta": {
+      "name": "Vibe Coder #1308",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Human"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "smug"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "grin"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Open Claw Chest"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "22ab4102a9281875369edc7ac1c38e1cff6f1b9ac7675469d76a4272d29ea2b0i5",
+    "meta": {
+      "name": "Vibe Coder #730",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Human"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "stoned"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "smile"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Pixel Corrupt"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "22ab4102a9281875369edc7ac1c38e1cff6f1b9ac7675469d76a4272d29ea2b0i6",
+    "meta": {
+      "name": "Vibe Coder #1211",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Elemental"
+        },
+        {
+          "trait_type": "head",
+          "value": "Rose Quartz"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "angry"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Airdrop Farmer Saga"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "22ab4102a9281875369edc7ac1c38e1cff6f1b9ac7675469d76a4272d29ea2b0i7",
+    "meta": {
+      "name": "Vibe Coder #707",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Elemental"
+        },
+        {
+          "trait_type": "head",
+          "value": "Water"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "angry"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Works On My Machine"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "22ab4102a9281875369edc7ac1c38e1cff6f1b9ac7675469d76a4272d29ea2b0i8",
+    "meta": {
+      "name": "Vibe Coder #1217",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Human"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Degen Diary V3"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "22ab4102a9281875369edc7ac1c38e1cff6f1b9ac7675469d76a4272d29ea2b0i9",
+    "meta": {
+      "name": "Vibe Coder #686",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Human"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "stoned"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "smile"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Context King Text Patch"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "22ab4102a9281875369edc7ac1c38e1cff6f1b9ac7675469d76a4272d29ea2b0i10",
+    "meta": {
+      "name": "Vibe Coder #1174",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Beast"
+        },
+        {
+          "trait_type": "head",
+          "value": "Vulture"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "angry"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Senior Dev Review"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "22ab4102a9281875369edc7ac1c38e1cff6f1b9ac7675469d76a4272d29ea2b0i11",
+    "meta": {
+      "name": "Vibe Coder #1321",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Food"
+        },
+        {
+          "trait_type": "head",
+          "value": "Nano Banana"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "sad"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "frown"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Open Claw Chest"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "22ab4102a9281875369edc7ac1c38e1cff6f1b9ac7675469d76a4272d29ea2b0i12",
+    "meta": {
+      "name": "Vibe Coder #219",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Coder"
+        },
+        {
+          "trait_type": "head",
+          "value": "Node Network"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "smug"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "smile"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Open Claw Chest"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "22ab4102a9281875369edc7ac1c38e1cff6f1b9ac7675469d76a4272d29ea2b0i13",
+    "meta": {
+      "name": "Vibe Coder #194",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Bitcoin"
+        },
+        {
+          "trait_type": "head",
+          "value": "Bitcoin B"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "glowing"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "none"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Few Understand"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "Yes"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "22ab4102a9281875369edc7ac1c38e1cff6f1b9ac7675469d76a4272d29ea2b0i14",
+    "meta": {
+      "name": "Vibe Coder #190",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Beast"
+        },
+        {
+          "trait_type": "head",
+          "value": "Chameleon"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "stoned"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "open"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Sub 10k Flex"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "22ab4102a9281875369edc7ac1c38e1cff6f1b9ac7675469d76a4272d29ea2b0i15",
+    "meta": {
+      "name": "Vibe Coder #915",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Human"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "angry"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Ocean Sunset"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "22ab4102a9281875369edc7ac1c38e1cff6f1b9ac7675469d76a4272d29ea2b0i16",
+    "meta": {
+      "name": "Vibe Coder #81",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Human"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "sad"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "frown"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Dark Mode Only"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "22ab4102a9281875369edc7ac1c38e1cff6f1b9ac7675469d76a4272d29ea2b0i17",
+    "meta": {
+      "name": "Vibe Coder #511",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Pirate Captain"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "covered"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Data Stream"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "22ab4102a9281875369edc7ac1c38e1cff6f1b9ac7675469d76a4272d29ea2b0i18",
+    "meta": {
+      "name": "Vibe Coder #622",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Beast"
+        },
+        {
+          "trait_type": "head",
+          "value": "Galaxy Sloth"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Pizza Slice Allover Red"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "22ab4102a9281875369edc7ac1c38e1cff6f1b9ac7675469d76a4272d29ea2b0i19",
+    "meta": {
+      "name": "Vibe Coder #876",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Demon"
+        },
+        {
+          "trait_type": "head",
+          "value": "Kraken Deep"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Solid Dusty Rose"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "22ab4102a9281875369edc7ac1c38e1cff6f1b9ac7675469d76a4272d29ea2b0i20",
+    "meta": {
+      "name": "Vibe Coder #110",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Coder"
+        },
+        {
+          "trait_type": "head",
+          "value": "Floppy Save"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Solid Cream"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "22ab4102a9281875369edc7ac1c38e1cff6f1b9ac7675469d76a4272d29ea2b0i21",
+    "meta": {
+      "name": "Vibe Coder #164",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Elemental"
+        },
+        {
+          "trait_type": "head",
+          "value": "Fuego"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "smug"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "grin"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Open Claw Chest"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "22ab4102a9281875369edc7ac1c38e1cff6f1b9ac7675469d76a4272d29ea2b0i22",
+    "meta": {
+      "name": "Vibe Coder #1976",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Human"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "glowing"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "smile"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Airdrop Farmer Saga"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "Yes"
+        },
+        {
+          "trait_type": "background",
+          "value": "Deep Abyss"
+        }
+      ]
+    }
+  },
+  {
+    "id": "22ab4102a9281875369edc7ac1c38e1cff6f1b9ac7675469d76a4272d29ea2b0i23",
+    "meta": {
+      "name": "Vibe Coder #2055",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Demon"
+        },
+        {
+          "trait_type": "head",
+          "value": "Think Harder"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "glowing"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Diamond Hands Allover Gold"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "Yes"
+        },
+        {
+          "trait_type": "background",
+          "value": "Glitch Lightning"
+        }
+      ]
+    }
+  },
+  {
+    "id": "22ab4102a9281875369edc7ac1c38e1cff6f1b9ac7675469d76a4272d29ea2b0i24",
+    "meta": {
+      "name": "Vibe Coder #2989",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Coder"
+        },
+        {
+          "trait_type": "head",
+          "value": "Dependency Wheel"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "smug"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "grin"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Solid Dusty Rose"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Statechain"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fcf4f92827dcc6608e9989edcffdae3c0d815b7aad9fa9f4a0f074c78308d1bbi0",
+    "meta": {
+      "name": "Vibe Coder #2993",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Demon"
+        },
+        {
+          "trait_type": "head",
+          "value": "Synth Wave Helmet"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Up Only"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fcf4f92827dcc6608e9989edcffdae3c0d815b7aad9fa9f4a0f074c78308d1bbi1",
+    "meta": {
+      "name": "Vibe Coder #2945",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Robot"
+        },
+        {
+          "trait_type": "head",
+          "value": "Microservice"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "smug"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "smile"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Sub 10k Flex"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fcf4f92827dcc6608e9989edcffdae3c0d815b7aad9fa9f4a0f074c78308d1bbi2",
+    "meta": {
+      "name": "Vibe Coder #2920",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Demon"
+        },
+        {
+          "trait_type": "head",
+          "value": "Insomniac"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "angry"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Fire Within"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fcf4f92827dcc6608e9989edcffdae3c0d815b7aad9fa9f4a0f074c78308d1bbi3",
+    "meta": {
+      "name": "Vibe Coder #2715",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Elemental"
+        },
+        {
+          "trait_type": "head",
+          "value": "Raindrop"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "stoned"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "smile"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "LFG Hype"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fcf4f92827dcc6608e9989edcffdae3c0d815b7aad9fa9f4a0f074c78308d1bbi4",
+    "meta": {
+      "name": "Vibe Coder #2520",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Elemental"
+        },
+        {
+          "trait_type": "head",
+          "value": "Opal Shimmer"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "GSD Prompt"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fcf4f92827dcc6608e9989edcffdae3c0d815b7aad9fa9f4a0f074c78308d1bbi5",
+    "meta": {
+      "name": "Vibe Coder #2476",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Bitcoin"
+        },
+        {
+          "trait_type": "head",
+          "value": "Ship It"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "angry"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Prune This"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fcf4f92827dcc6608e9989edcffdae3c0d815b7aad9fa9f4a0f074c78308d1bbi6",
+    "meta": {
+      "name": "Vibe Coder #2430",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Pixel Perfect"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Seed Phrase Panic"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fcf4f92827dcc6608e9989edcffdae3c0d815b7aad9fa9f4a0f074c78308d1bbi7",
+    "meta": {
+      "name": "Vibe Coder #2200",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Food"
+        },
+        {
+          "trait_type": "head",
+          "value": "Onigiri"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "HODL Forever Text Patch"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fcf4f92827dcc6608e9989edcffdae3c0d815b7aad9fa9f4a0f074c78308d1bbi8",
+    "meta": {
+      "name": "Vibe Coder #2159",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Robot"
+        },
+        {
+          "trait_type": "head",
+          "value": "CRT Monitor"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Works On My Machine"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fcf4f92827dcc6608e9989edcffdae3c0d815b7aad9fa9f4a0f074c78308d1bbi9",
+    "meta": {
+      "name": "Vibe Coder #2122",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Coder"
+        },
+        {
+          "trait_type": "head",
+          "value": "Console Log"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "smug"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "smile"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "HODL Forever Text Patch"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fcf4f92827dcc6608e9989edcffdae3c0d815b7aad9fa9f4a0f074c78308d1bbi10",
+    "meta": {
+      "name": "Vibe Coder #1871",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Demon"
+        },
+        {
+          "trait_type": "head",
+          "value": "Null Pointer"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "angry"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Degen Diary V3"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fcf4f92827dcc6608e9989edcffdae3c0d815b7aad9fa9f4a0f074c78308d1bbi11",
+    "meta": {
+      "name": "Vibe Coder #1799",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Vibe 420 Shades Green"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "covered"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "smile"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Open Claw Chest"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fcf4f92827dcc6608e9989edcffdae3c0d815b7aad9fa9f4a0f074c78308d1bbi12",
+    "meta": {
+      "name": "Vibe Coder #1518",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Coder"
+        },
+        {
+          "trait_type": "head",
+          "value": "LLM Wiki"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "stoned"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "smile"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Solid Cream"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fcf4f92827dcc6608e9989edcffdae3c0d815b7aad9fa9f4a0f074c78308d1bbi13",
+    "meta": {
+      "name": "Vibe Coder #1442",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Coder"
+        },
+        {
+          "trait_type": "head",
+          "value": "Rate Limited"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "sad"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "frown"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "REKT Survivor"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fcf4f92827dcc6608e9989edcffdae3c0d815b7aad9fa9f4a0f074c78308d1bbi14",
+    "meta": {
+      "name": "Vibe Coder #1358",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Coder"
+        },
+        {
+          "trait_type": "head",
+          "value": "Commit Streak"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Diamond Rain"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fcf4f92827dcc6608e9989edcffdae3c0d815b7aad9fa9f4a0f074c78308d1bbi15",
+    "meta": {
+      "name": "Vibe Coder #1213",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Human"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "stoned"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "smile"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Holographic"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fcf4f92827dcc6608e9989edcffdae3c0d815b7aad9fa9f4a0f074c78308d1bbi16",
+    "meta": {
+      "name": "Vibe Coder #1203",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Beast"
+        },
+        {
+          "trait_type": "head",
+          "value": "Peace Frog"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Bull To Bear Story"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fcf4f92827dcc6608e9989edcffdae3c0d815b7aad9fa9f4a0f074c78308d1bbi17",
+    "meta": {
+      "name": "Vibe Coder #1124",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Robot"
+        },
+        {
+          "trait_type": "head",
+          "value": "Gamer Rgb Hoodie Hoodie"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "covered"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "grin"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Polymarket Degen"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fcf4f92827dcc6608e9989edcffdae3c0d815b7aad9fa9f4a0f074c78308d1bbi18",
+    "meta": {
+      "name": "Vibe Coder #1021",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Scar Face"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "smug"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "smile"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Solid Slate Blue"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fcf4f92827dcc6608e9989edcffdae3c0d815b7aad9fa9f4a0f074c78308d1bbi19",
+    "meta": {
+      "name": "Vibe Coder #652",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Headphones"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "angry"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Solid Slate Blue"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fcf4f92827dcc6608e9989edcffdae3c0d815b7aad9fa9f4a0f074c78308d1bbi20",
+    "meta": {
+      "name": "Vibe Coder #598",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Bitcoin"
+        },
+        {
+          "trait_type": "head",
+          "value": "Runes Uncommon"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "smug"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "smile"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Solid Navy"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fcf4f92827dcc6608e9989edcffdae3c0d815b7aad9fa9f4a0f074c78308d1bbi21",
+    "meta": {
+      "name": "Vibe Coder #362",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Beast"
+        },
+        {
+          "trait_type": "head",
+          "value": "Owl Wisdom"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "teeth"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Sub 10k Flex"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fcf4f92827dcc6608e9989edcffdae3c0d815b7aad9fa9f4a0f074c78308d1bbi22",
+    "meta": {
+      "name": "Vibe Coder #70",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Elemental"
+        },
+        {
+          "trait_type": "head",
+          "value": "Tornado Spin"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "smug"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "smile"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Context King Text Patch"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fcf4f92827dcc6608e9989edcffdae3c0d815b7aad9fa9f4a0f074c78308d1bbi23",
+    "meta": {
+      "name": "Vibe Coder #103",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Chill Guy"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "grin"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Solid Olive"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fcf4f92827dcc6608e9989edcffdae3c0d815b7aad9fa9f4a0f074c78308d1bbi24",
+    "meta": {
+      "name": "Vibe Coder #20",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Demon"
+        },
+        {
+          "trait_type": "head",
+          "value": "WAGMI"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Ship It Split Patch"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Solid Classic Brown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fcf4f92827dcc6608e9989edcffdae3c0d815b7aad9fa9f4a0f074c78308d1bbi25",
+    "meta": {
+      "name": "Vibe Coder #90",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Demon"
+        },
+        {
+          "trait_type": "head",
+          "value": "Npc Meme"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "smug"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "smile"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Ser Anon"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "HODL II"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fcf4f92827dcc6608e9989edcffdae3c0d815b7aad9fa9f4a0f074c78308d1bbi26",
+    "meta": {
+      "name": "Vibe Coder #867",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Coder"
+        },
+        {
+          "trait_type": "head",
+          "value": "Diff Merge"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Diamond Hands Allover Gold"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Generational Bottom II"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fcf4f92827dcc6608e9989edcffdae3c0d815b7aad9fa9f4a0f074c78308d1bbi27",
+    "meta": {
+      "name": "Vibe Coder #2921",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Human"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "smug"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "smile"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Whale Watching"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "HODL II"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fcf4f92827dcc6608e9989edcffdae3c0d815b7aad9fa9f4a0f074c78308d1bbi28",
+    "meta": {
+      "name": "Vibe Coder #2898",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Elemental"
+        },
+        {
+          "trait_type": "head",
+          "value": "Pyrite"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "smug"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "smile"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Sub 10k Flex"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Rugged"
+        }
+      ]
+    }
+  },
+  {
+    "id": "cf2f23e0f5503df42c15bf01068f7debe875b37f83ea920f0264b34f6ada7addi0",
+    "meta": {
+      "name": "Vibe Coder #2816",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Bitcoin"
+        },
+        {
+          "trait_type": "head",
+          "value": "Chancellor Brink"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "glowing"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "smile"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Stay Mad Maxi"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "Yes"
+        },
+        {
+          "trait_type": "background",
+          "value": "Ordinals"
+        }
+      ]
+    }
+  },
+  {
+    "id": "cf2f23e0f5503df42c15bf01068f7debe875b37f83ea920f0264b34f6ada7addi1",
+    "meta": {
+      "name": "Vibe Coder #2750",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Masked Human"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Open Claw Chest"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Stacksats"
+        }
+      ]
+    }
+  },
+  {
+    "id": "cf2f23e0f5503df42c15bf01068f7debe875b37f83ea920f0264b34f6ada7addi2",
+    "meta": {
+      "name": "Vibe Coder #2757",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Coder"
+        },
+        {
+          "trait_type": "head",
+          "value": "QR Code"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "GSD Terminal Chest"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Crypto Temple"
+        }
+      ]
+    }
+  },
+  {
+    "id": "cf2f23e0f5503df42c15bf01068f7debe875b37f83ea920f0264b34f6ada7addi3",
+    "meta": {
+      "name": "Vibe Coder #2733",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Cosmic"
+        },
+        {
+          "trait_type": "head",
+          "value": "Galaxy Spiral"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Holographic"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Burning Riot City"
+        }
+      ]
+    }
+  },
+  {
+    "id": "cf2f23e0f5503df42c15bf01068f7debe875b37f83ea920f0264b34f6ada7addi4",
+    "meta": {
+      "name": "Vibe Coder #2711",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Human"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "smug"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "smile"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Vibe Coder Text Patch"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "GM Dark"
+        }
+      ]
+    }
+  },
+  {
+    "id": "cf2f23e0f5503df42c15bf01068f7debe875b37f83ea920f0264b34f6ada7addi5",
+    "meta": {
+      "name": "Vibe Coder #2646",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Coder"
+        },
+        {
+          "trait_type": "head",
+          "value": "Agent Swarm"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "smug"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "grin"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Bitcoin B Allover Orange"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "AI VS BTC"
+        }
+      ]
+    }
+  },
+  {
+    "id": "cf2f23e0f5503df42c15bf01068f7debe875b37f83ea920f0264b34f6ada7addi6",
+    "meta": {
+      "name": "Vibe Coder #2613",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Human"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Vibe Coder Chest"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Tattoo Flash"
+        }
+      ]
+    }
+  },
+  {
+    "id": "cf2f23e0f5503df42c15bf01068f7debe875b37f83ea920f0264b34f6ada7addi7",
+    "meta": {
+      "name": "Vibe Coder #2536",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Coder"
+        },
+        {
+          "trait_type": "head",
+          "value": "Copypasta"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "dubious"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "grin"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Hold Or Fold"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Fork War II"
+        }
+      ]
+    }
+  },
+  {
+    "id": "cf2f23e0f5503df42c15bf01068f7debe875b37f83ea920f0264b34f6ada7addi8",
+    "meta": {
+      "name": "Vibe Coder #2459",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Bitcoin"
+        },
+        {
+          "trait_type": "head",
+          "value": "Rune Scriber"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "angry"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Context Rot Saga"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "AI VS BTC II"
+        }
+      ]
+    }
+  },
+  {
+    "id": "cf2f23e0f5503df42c15bf01068f7debe875b37f83ea920f0264b34f6ada7addi9",
+    "meta": {
+      "name": "Vibe Coder #2379",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Beast"
+        },
+        {
+          "trait_type": "head",
+          "value": "Octopus"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Lava Flow"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Opreturn"
+        }
+      ]
+    }
+  },
+  {
+    "id": "cf2f23e0f5503df42c15bf01068f7debe875b37f83ea920f0264b34f6ada7addi10",
+    "meta": {
+      "name": "Vibe Coder #2375",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Coder"
+        },
+        {
+          "trait_type": "head",
+          "value": "Shark Hood"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Did The Snapshot Hit"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Rugged"
+        }
+      ]
+    }
+  },
+  {
+    "id": "cf2f23e0f5503df42c15bf01068f7debe875b37f83ea920f0264b34f6ada7addi11",
+    "meta": {
+      "name": "Vibe Coder #2354",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Demon"
+        },
+        {
+          "trait_type": "head",
+          "value": "Astronaut"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "teeth"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Inscribed Forever"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Rugged II"
+        }
+      ]
+    }
+  },
+  {
+    "id": "cf2f23e0f5503df42c15bf01068f7debe875b37f83ea920f0264b34f6ada7addi12",
+    "meta": {
+      "name": "Vibe Coder #2321",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Elemental"
+        },
+        {
+          "trait_type": "head",
+          "value": "Moba Legend"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "covered"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "angry"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Fire Within"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Eldritch Forest"
+        }
+      ]
+    }
+  },
+  {
+    "id": "cf2f23e0f5503df42c15bf01068f7debe875b37f83ea920f0264b34f6ada7addi13",
+    "meta": {
+      "name": "Vibe Coder #2283",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Demon"
+        },
+        {
+          "trait_type": "head",
+          "value": "Anon"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "smug"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "smile"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Zen Strokes"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Ordinals II"
+        }
+      ]
+    }
+  },
+  {
+    "id": "cf2f23e0f5503df42c15bf01068f7debe875b37f83ea920f0264b34f6ada7addi14",
+    "meta": {
+      "name": "Vibe Coder #2278",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Bitcoin"
+        },
+        {
+          "trait_type": "head",
+          "value": "Bitmap Block"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "angry"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Inscribed Forever Patch"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "HFSP"
+        }
+      ]
+    }
+  },
+  {
+    "id": "cf2f23e0f5503df42c15bf01068f7debe875b37f83ea920f0264b34f6ada7addi15",
+    "meta": {
+      "name": "Vibe Coder #2236",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Coder"
+        },
+        {
+          "trait_type": "head",
+          "value": "Readme Book"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "angry"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "The Loop Overnight"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Statechain II"
+        }
+      ]
+    }
+  },
+  {
+    "id": "cf2f23e0f5503df42c15bf01068f7debe875b37f83ea920f0264b34f6ada7addi16",
+    "meta": {
+      "name": "Vibe Coder #2208",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Demon"
+        },
+        {
+          "trait_type": "head",
+          "value": "Yeti Snow"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "angry"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Git Blame"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Crypto Temple"
+        }
+      ]
+    }
+  },
+  {
+    "id": "cf2f23e0f5503df42c15bf01068f7debe875b37f83ea920f0264b34f6ada7addi17",
+    "meta": {
+      "name": "Vibe Coder #2124",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Human"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "stoned"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "smile"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Bitcoin Block Patch"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Scratchboard"
+        }
+      ]
+    }
+  },
+  {
+    "id": "cf2f23e0f5503df42c15bf01068f7debe875b37f83ea920f0264b34f6ada7addi18",
+    "meta": {
+      "name": "Vibe Coder #2092",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Segfault"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "stoned"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "smile"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Solid Cream"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "21M II"
+        }
+      ]
+    }
+  },
+  {
+    "id": "cf2f23e0f5503df42c15bf01068f7debe875b37f83ea920f0264b34f6ada7addi19",
+    "meta": {
+      "name": "Vibe Coder #2034",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Elemental"
+        },
+        {
+          "trait_type": "head",
+          "value": "Diamond Crystal"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Ralph Loop Chest"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Dead Arcade"
+        }
+      ]
+    }
+  },
+  {
+    "id": "cf2f23e0f5503df42c15bf01068f7debe875b37f83ea920f0264b34f6ada7addi20",
+    "meta": {
+      "name": "Vibe Coder #2007",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Bitcoin"
+        },
+        {
+          "trait_type": "head",
+          "value": "Dollar Sign Face"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "sad"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "frown"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "NGMI Support Group"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Cyber Rain"
+        }
+      ]
+    }
+  },
+  {
+    "id": "b399bc06d26f1e6ec3e15e93f3f1b5d6b61ba8e5db87ec423d897a0db0fbf2e9i0",
+    "meta": {
+      "name": "Vibe Coder #1956",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Human"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Degen Diary V3"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Street Tags"
+        }
+      ]
+    }
+  },
+  {
+    "id": "b399bc06d26f1e6ec3e15e93f3f1b5d6b61ba8e5db87ec423d897a0db0fbf2e9i1",
+    "meta": {
+      "name": "Vibe Coder #1951",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Elemental"
+        },
+        {
+          "trait_type": "head",
+          "value": "Smoke Curl"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "smug"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "smile"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Lava Flow"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Diamond Hands"
+        }
+      ]
+    }
+  },
+  {
+    "id": "b399bc06d26f1e6ec3e15e93f3f1b5d6b61ba8e5db87ec423d897a0db0fbf2e9i2",
+    "meta": {
+      "name": "Vibe Coder #1949",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Cosmic"
+        },
+        {
+          "trait_type": "head",
+          "value": "Psychedelic Swirl"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "sad"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "neutral"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "The Loop Overnight"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Subway Platform"
+        }
+      ]
+    }
+  },
+  {
+    "id": "b399bc06d26f1e6ec3e15e93f3f1b5d6b61ba8e5db87ec423d897a0db0fbf2e9i3",
+    "meta": {
+      "name": "Vibe Coder #1870",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Bitcoin"
+        },
+        {
+          "trait_type": "head",
+          "value": "ETF Approval"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Context King Text Patch"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Matrix Code Rain"
+        }
+      ]
+    }
+  },
+  {
+    "id": "b399bc06d26f1e6ec3e15e93f3f1b5d6b61ba8e5db87ec423d897a0db0fbf2e9i4",
+    "meta": {
+      "name": "Vibe Coder #1836",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Elemental"
+        },
+        {
+          "trait_type": "head",
+          "value": "Ice Elemental"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Solid Dusty Rose"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Glitch Mempool"
+        }
+      ]
+    }
+  },
+  {
+    "id": "b399bc06d26f1e6ec3e15e93f3f1b5d6b61ba8e5db87ec423d897a0db0fbf2e9i5",
+    "meta": {
+      "name": "Vibe Coder #1692",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Coder"
+        },
+        {
+          "trait_type": "head",
+          "value": "Split Face Devil"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Bye Bye Eden"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Collage Pizzaday"
+        }
+      ]
+    }
+  },
+  {
+    "id": "b399bc06d26f1e6ec3e15e93f3f1b5d6b61ba8e5db87ec423d897a0db0fbf2e9i6",
+    "meta": {
+      "name": "Vibe Coder #1674",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Elemental"
+        },
+        {
+          "trait_type": "head",
+          "value": "Lightning Bolt"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "sad"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "frown"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Solid Dusty Rose"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "GM Dark"
+        }
+      ]
+    }
+  },
+  {
+    "id": "b399bc06d26f1e6ec3e15e93f3f1b5d6b61ba8e5db87ec423d897a0db0fbf2e9i7",
+    "meta": {
+      "name": "Vibe Coder #1652",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Human"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "smug"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "grin"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Hold Or Fold"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Runes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "b399bc06d26f1e6ec3e15e93f3f1b5d6b61ba8e5db87ec423d897a0db0fbf2e9i8",
+    "meta": {
+      "name": "Vibe Coder #1639",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Robot"
+        },
+        {
+          "trait_type": "head",
+          "value": "Blue Screen"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "angry"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Pizza Slice Allover Red"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Topographic Map"
+        }
+      ]
+    }
+  },
+  {
+    "id": "b399bc06d26f1e6ec3e15e93f3f1b5d6b61ba8e5db87ec423d897a0db0fbf2e9i9",
+    "meta": {
+      "name": "Vibe Coder #1598",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Elemental"
+        },
+        {
+          "trait_type": "head",
+          "value": "Forest Spirit"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "teeth"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Touch Grass"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "BIP444"
+        }
+      ]
+    }
+  },
+  {
+    "id": "b399bc06d26f1e6ec3e15e93f3f1b5d6b61ba8e5db87ec423d897a0db0fbf2e9i10",
+    "meta": {
+      "name": "Vibe Coder #1603",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Elemental"
+        },
+        {
+          "trait_type": "head",
+          "value": "Cold Storage"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "stoned"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "frown"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Wen Moon"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Hermes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "b399bc06d26f1e6ec3e15e93f3f1b5d6b61ba8e5db87ec423d897a0db0fbf2e9i11",
+    "meta": {
+      "name": "Vibe Coder #1517",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Demon"
+        },
+        {
+          "trait_type": "head",
+          "value": "Inscription Zero"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "glowing"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Wen Moon"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "Yes"
+        },
+        {
+          "trait_type": "background",
+          "value": "Generational Bottom"
+        }
+      ]
+    }
+  },
+  {
+    "id": "b399bc06d26f1e6ec3e15e93f3f1b5d6b61ba8e5db87ec423d897a0db0fbf2e9i12",
+    "meta": {
+      "name": "Vibe Coder #1459",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Cosmic"
+        },
+        {
+          "trait_type": "head",
+          "value": "Alien Grey"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "angry"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Localhost 3000"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "21M"
+        }
+      ]
+    }
+  },
+  {
+    "id": "b399bc06d26f1e6ec3e15e93f3f1b5d6b61ba8e5db87ec423d897a0db0fbf2e9i13",
+    "meta": {
+      "name": "Vibe Coder #1371",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Beast"
+        },
+        {
+          "trait_type": "head",
+          "value": "Hedgehog Spike"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "glowing"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "The Vibe Shift"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "Yes"
+        },
+        {
+          "trait_type": "background",
+          "value": "Ordinals II"
+        }
+      ]
+    }
+  },
+  {
+    "id": "b399bc06d26f1e6ec3e15e93f3f1b5d6b61ba8e5db87ec423d897a0db0fbf2e9i14",
+    "meta": {
+      "name": "Vibe Coder #1365",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Elemental"
+        },
+        {
+          "trait_type": "head",
+          "value": "Rune Caster"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Solid Slate Blue"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Burning Riot City"
+        }
+      ]
+    }
+  },
+  {
+    "id": "b399bc06d26f1e6ec3e15e93f3f1b5d6b61ba8e5db87ec423d897a0db0fbf2e9i15",
+    "meta": {
+      "name": "Vibe Coder #1352",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Human"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Diamond Hands Allover Gold"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Glitch Halving"
+        }
+      ]
+    }
+  },
+  {
+    "id": "b399bc06d26f1e6ec3e15e93f3f1b5d6b61ba8e5db87ec423d897a0db0fbf2e9i16",
+    "meta": {
+      "name": "Vibe Coder #1354",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Human"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "sad"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "frown"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Data Stream"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Marker Warm"
+        }
+      ]
+    }
+  },
+  {
+    "id": "b399bc06d26f1e6ec3e15e93f3f1b5d6b61ba8e5db87ec423d897a0db0fbf2e9i17",
+    "meta": {
+      "name": "Vibe Coder #1263",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Beast"
+        },
+        {
+          "trait_type": "head",
+          "value": "Ankylosaurus"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "dubious"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "neutral"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "First Block"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Halving II"
+        }
+      ]
+    }
+  },
+  {
+    "id": "b399bc06d26f1e6ec3e15e93f3f1b5d6b61ba8e5db87ec423d897a0db0fbf2e9i18",
+    "meta": {
+      "name": "Vibe Coder #1195",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Bitcoin"
+        },
+        {
+          "trait_type": "head",
+          "value": "Recursive Inscriber"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "angry"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Context Rot Saga"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Wagmi Dark"
+        }
+      ]
+    }
+  },
+  {
+    "id": "b399bc06d26f1e6ec3e15e93f3f1b5d6b61ba8e5db87ec423d897a0db0fbf2e9i19",
+    "meta": {
+      "name": "Vibe Coder #1172",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Bitcoin"
+        },
+        {
+          "trait_type": "head",
+          "value": "Sat Stacker"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "stoned"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "smile"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Skull Scatter"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Opreturn"
+        }
+      ]
+    }
+  },
+  {
+    "id": "b399bc06d26f1e6ec3e15e93f3f1b5d6b61ba8e5db87ec423d897a0db0fbf2e9i20",
+    "meta": {
+      "name": "Vibe Coder #1087",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Mime Striped"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "sad"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "frown"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Data Stream"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Matrix Code Rain"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2252689d144663fe987f1ff0f1029b451a57e67c320e16bab0f6666d9a7e67fdi0",
+    "meta": {
+      "name": "Vibe Coder #1063",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Human"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "smug"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "smile"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "HODL Forever Text Patch"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Hermes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2252689d144663fe987f1ff0f1029b451a57e67c320e16bab0f6666d9a7e67fdi1",
+    "meta": {
+      "name": "Vibe Coder #858",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Bitcoin"
+        },
+        {
+          "trait_type": "head",
+          "value": "Rat Poison Squared"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "glowing"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Bull To Bear Story"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "Yes"
+        },
+        {
+          "trait_type": "background",
+          "value": "Tokenmaxxing"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2252689d144663fe987f1ff0f1029b451a57e67c320e16bab0f6666d9a7e67fdi2",
+    "meta": {
+      "name": "Vibe Coder #853",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Elemental"
+        },
+        {
+          "trait_type": "head",
+          "value": "Deep Reasoning"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "glowing"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "smile"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Skull Scatter"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "Yes"
+        },
+        {
+          "trait_type": "background",
+          "value": "Agents Rogue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2252689d144663fe987f1ff0f1029b451a57e67c320e16bab0f6666d9a7e67fdi3",
+    "meta": {
+      "name": "Vibe Coder #841",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Food"
+        },
+        {
+          "trait_type": "head",
+          "value": "Energy Drink"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "covered"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "smile"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Shoulda Sold"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Ordinals II"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2252689d144663fe987f1ff0f1029b451a57e67c320e16bab0f6666d9a7e67fdi4",
+    "meta": {
+      "name": "Vibe Coder #718",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Coder"
+        },
+        {
+          "trait_type": "head",
+          "value": "Localhost"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Solid Black"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Mtgox II"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2252689d144663fe987f1ff0f1029b451a57e67c320e16bab0f6666d9a7e67fdi5",
+    "meta": {
+      "name": "Vibe Coder #682",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Human"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "smug"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "grin"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Candlestick Chaos"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Opreturn II"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2252689d144663fe987f1ff0f1029b451a57e67c320e16bab0f6666d9a7e67fdi6",
+    "meta": {
+      "name": "Vibe Coder #679",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Elemental"
+        },
+        {
+          "trait_type": "head",
+          "value": "Just Vibes"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "sad"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "frown"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Senior Dev Review"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Holographic"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2252689d144663fe987f1ff0f1029b451a57e67c320e16bab0f6666d9a7e67fdi7",
+    "meta": {
+      "name": "Vibe Coder #669",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Elemental"
+        },
+        {
+          "trait_type": "head",
+          "value": "Ruby Red Gem"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "smug"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "smile"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Vibe Coder Chest"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "HFSP II"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2252689d144663fe987f1ff0f1029b451a57e67c320e16bab0f6666d9a7e67fdi8",
+    "meta": {
+      "name": "Vibe Coder #670",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Attention Head"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "angry"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Sub 10k Flex"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "HFSP"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2252689d144663fe987f1ff0f1029b451a57e67c320e16bab0f6666d9a7e67fdi9",
+    "meta": {
+      "name": "Vibe Coder #671",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Elemental"
+        },
+        {
+          "trait_type": "head",
+          "value": "Mountain Peak"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "glowing"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "grin"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Bitcoin Block Patch"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "Yes"
+        },
+        {
+          "trait_type": "background",
+          "value": "Diamond Hands"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2252689d144663fe987f1ff0f1029b451a57e67c320e16bab0f6666d9a7e67fdi10",
+    "meta": {
+      "name": "Vibe Coder #552",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Beast"
+        },
+        {
+          "trait_type": "head",
+          "value": "Molty"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "GSD Terminal Chest"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Stencil Brick"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2252689d144663fe987f1ff0f1029b451a57e67c320e16bab0f6666d9a7e67fdi11",
+    "meta": {
+      "name": "Vibe Coder #525",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Robot"
+        },
+        {
+          "trait_type": "head",
+          "value": "Final Boss"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "display"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "neutral"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "REKT Survivor"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Vibe Code"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2252689d144663fe987f1ff0f1029b451a57e67c320e16bab0f6666d9a7e67fdi12",
+    "meta": {
+      "name": "Vibe Coder #513",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Coder"
+        },
+        {
+          "trait_type": "head",
+          "value": "Block Stacker"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "stoned"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "frown"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "HODL Forever Text Patch"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Spray Runes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2252689d144663fe987f1ff0f1029b451a57e67c320e16bab0f6666d9a7e67fdi13",
+    "meta": {
+      "name": "Vibe Coder #498",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Demon"
+        },
+        {
+          "trait_type": "head",
+          "value": "Zombie Green"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "sad"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "frown"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Inscribed Forever Patch"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Cliff Storm"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2252689d144663fe987f1ff0f1029b451a57e67c320e16bab0f6666d9a7e67fdi14",
+    "meta": {
+      "name": "Vibe Coder #483",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Human"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "stoned"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "neutral"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Lava Flow"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Glitch Genesis"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2252689d144663fe987f1ff0f1029b451a57e67c320e16bab0f6666d9a7e67fdi15",
+    "meta": {
+      "name": "Vibe Coder #416",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Elemental"
+        },
+        {
+          "trait_type": "head",
+          "value": "Kernel Panic"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "angry"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Did The Snapshot Hit"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Deep Abyss"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2252689d144663fe987f1ff0f1029b451a57e67c320e16bab0f6666d9a7e67fdi16",
+    "meta": {
+      "name": "Vibe Coder #379",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Human"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "stoned"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "smile"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Touch Grass"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Stencil Spray"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2252689d144663fe987f1ff0f1029b451a57e67c320e16bab0f6666d9a7e67fdi17",
+    "meta": {
+      "name": "Vibe Coder #352",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Beast"
+        },
+        {
+          "trait_type": "head",
+          "value": "Shark"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "glowing"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Seed Phrase Panic"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "Yes"
+        },
+        {
+          "trait_type": "background",
+          "value": "Collage Bear"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2252689d144663fe987f1ff0f1029b451a57e67c320e16bab0f6666d9a7e67fdi18",
+    "meta": {
+      "name": "Vibe Coder #349",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Demon"
+        },
+        {
+          "trait_type": "head",
+          "value": "Claw Mark"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Solid Heather Gray"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Statechain"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2252689d144663fe987f1ff0f1029b451a57e67c320e16bab0f6666d9a7e67fdi19",
+    "meta": {
+      "name": "Vibe Coder #286",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Tribute Pepperoni Ninja"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "sad"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "frown"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "GSD Terminal Chest"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Terminal Node"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2252689d144663fe987f1ff0f1029b451a57e67c320e16bab0f6666d9a7e67fdi20",
+    "meta": {
+      "name": "Vibe Coder #274",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Cosmic"
+        },
+        {
+          "trait_type": "head",
+          "value": "Few Understand"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Touch Grass"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "AI VS BTC"
+        }
+      ]
+    }
+  },
+  {
+    "id": "f827f9978e0c9a1186dd3abb3e96403dbfbcc491a11504ac789c89ac6c33894fi0",
+    "meta": {
+      "name": "Vibe Coder #259",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Human"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Airdrop Farmer Saga"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Microscopy"
+        }
+      ]
+    }
+  },
+  {
+    "id": "f827f9978e0c9a1186dd3abb3e96403dbfbcc491a11504ac789c89ac6c33894fi1",
+    "meta": {
+      "name": "Vibe Coder #238",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Beast"
+        },
+        {
+          "trait_type": "head",
+          "value": "Frog"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "fangs"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Solid Olive"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "NGMI"
+        }
+      ]
+    }
+  },
+  {
+    "id": "f827f9978e0c9a1186dd3abb3e96403dbfbcc491a11504ac789c89ac6c33894fi2",
+    "meta": {
+      "name": "Vibe Coder #166",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Coder"
+        },
+        {
+          "trait_type": "head",
+          "value": "Get Shit Done"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "sad"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "frown"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Zen Strokes"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Neon Rain Alley"
+        }
+      ]
+    }
+  },
+  {
+    "id": "f827f9978e0c9a1186dd3abb3e96403dbfbcc491a11504ac789c89ac6c33894fi3",
+    "meta": {
+      "name": "Vibe Coder #148",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Human"
+        },
+        {
+          "trait_type": "head",
+          "value": "Human"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "grin"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Pixel Corrupt"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Term Sync"
+        }
+      ]
+    }
+  },
+  {
+    "id": "f827f9978e0c9a1186dd3abb3e96403dbfbcc491a11504ac789c89ac6c33894fi4",
+    "meta": {
+      "name": "Vibe Coder #141",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Coder"
+        },
+        {
+          "trait_type": "head",
+          "value": "Rlhf Trainer"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "glowing"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "neutral"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Ship It Text Patch"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "Yes"
+        },
+        {
+          "trait_type": "background",
+          "value": "Cursed Inscriptions"
+        }
+      ]
+    }
+  },
+  {
+    "id": "f827f9978e0c9a1186dd3abb3e96403dbfbcc491a11504ac789c89ac6c33894fi5",
+    "meta": {
+      "name": "Vibe Coder #69",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Cosmic"
+        },
+        {
+          "trait_type": "head",
+          "value": "Crescent Moon"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "angry"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "angry"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Dark Mode Only"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "GM Dark"
+        }
+      ]
+    }
+  },
+  {
+    "id": "f827f9978e0c9a1186dd3abb3e96403dbfbcc491a11504ac789c89ac6c33894fi6",
+    "meta": {
+      "name": "Vibe Coder #41",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Bitcoin"
+        },
+        {
+          "trait_type": "head",
+          "value": "Bitmap District"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "stoned"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "smile"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Up"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "The Loop Overnight"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Supercycle II"
+        }
+      ]
+    }
+  },
+  {
+    "id": "f827f9978e0c9a1186dd3abb3e96403dbfbcc491a11504ac789c89ac6c33894fi7",
+    "meta": {
+      "name": "Vibe Coder #34",
+      "attributes": [
+        {
+          "trait_type": "collection",
+          "value": "Vibe Coders"
+        },
+        {
+          "trait_type": "category",
+          "value": "Elemental"
+        },
+        {
+          "trait_type": "head",
+          "value": "Touch Grass"
+        },
+        {
+          "trait_type": "eyes",
+          "value": "stoned"
+        },
+        {
+          "trait_type": "mouth",
+          "value": "smile"
+        },
+        {
+          "trait_type": "hood",
+          "value": "Down"
+        },
+        {
+          "trait_type": "hoodie",
+          "value": "Solid Black"
+        },
+        {
+          "trait_type": "glowing_eyes",
+          "value": "No"
+        },
+        {
+          "trait_type": "background",
+          "value": "Stacksats II"
+        }
+      ]
+    }
+  }
+]
