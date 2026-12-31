@@ -1,0 +1,11 @@
+{
+  "name": "A1 by OTO",
+  "slug": "a1_oto",
+  "supply": 100,
+  "description": "Audiovisual artwork created with code, algorithms and bitcoin blockhash.It is randomly generated on the spot, based on blockhash value and inscriptions (p5.js and Tone.js), that are recursively called.It's a dynamic art that continues to evolve alongside Bitcoin.The original is inscribed on an 'black uncommon sat'.Additionally, another 1/1 version is inscribed on the same sat as a 'cursed inscription'.Click to start audio",
+  "twitter_link": "https://x.com/otograf_jp",
+  "website_link": "",
+  "discord_link": "",
+  "source_url": "https://www.satflow.com/ordinals/a1_oto",
+  "icon": "https://next-cdn.unisat.space/static/collection/a1_oto.png"
+}
