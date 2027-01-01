@@ -1,9 +1,13 @@
 {
-  "name": "!PUNKS",  
-  "description": "210 !PUNKS inscribed on the Bitcoin blockchain.",
-  "discord_link": "https://discord.gg/eUduJADShk",
-  "inscription_icon": "bbde6727da7682679441b56760e100f101666d8252c92cf77a7d34fdcfa091aei0",
-  "supply": "210",
   "slug": "!PUNKS",
-  "twitter_link": "https://twitter.com/___PUNKS"
+  "name": "!PUNKS",
+  "description": "210 !PUNKS inscribed on the Bitcoin blockchain.",
+  "inscription_icon": "bbde6727da7682679441b56760e100f101666d8252c92cf77a7d34fdcfa091aei0",
+  "iconContentType": "image/png",
+  "iconContentTypeResolved": "",
+  "supply": "210",
+  "twitter_link": "https://twitter.com/___PUNKS",
+  "discord_link": "https://discord.gg/eUduJADShk",
+  "website_link": "",
+  "emptyMembership": true
 }
